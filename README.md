@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Kayala Chaitanya 👋
 
-<!--
-**chaitu3190/chaitu3190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & Data Science graduate (2025) with full stack training. I build REST APIs and microservices with Java and Spring Boot.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- **Languages:** Java, Python, SQL, JavaScript
+- **Backend:** Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, JDBC
+- **Frontend:** HTML5, CSS3, JavaScript (ES6), React
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Maven, Postman, VS Code, Eclipse (STS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+**Zorvilo – Full-Stack E-Commerce App**
+Role-based store with JWT authentication, product catalog and cart, built with Spring Boot, MySQL and React.
+
+**Staff Leave Management System**
+Three Spring Boot microservices for staff records and leave approval, secured with Spring Security and JWT.
+
+## 📫 Connect
+- [LinkedIn](https://www.linkedin.com/in/kayala-chaitanya)
+- kayalachaitanya3190@gmail.com
